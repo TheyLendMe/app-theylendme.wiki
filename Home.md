@@ -1,1 +1,6 @@
-Welcome to the app-theylendme wiki!
+(Documentation under construction)
+
+- [[Classes|Classes]]
+
+- [[Errors|Errors]]
+
