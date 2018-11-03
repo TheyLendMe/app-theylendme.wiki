@@ -118,7 +118,7 @@ Its [constructor](https://www.dartlang.org/guides/language/language-tour#constru
 	- String **img**: user's best selfie as an image URL
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
-The same as [Entity](#methods_3), and:
+The same as [Entity](#methods-3), and:
 
 - **getNotTopics**(): returns a list of topics the user is suscribed to
 - **createGroup**({String groupName, String info, String email, String tfno, bool autoloan = false, bool private = false, File img}): create a new group. groupName, info, email, tfno and img are optional. there are two parameters more:
@@ -145,7 +145,7 @@ Its [constructor](https://www.dartlang.org/guides/language/language-tour#constru
 	- bool **private**: group's visibility. False by default
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
-The same as [Entity](#methods_3), and:
+The same as [Entity](#methods-3), and:
 
 - **addUser**(User newUser): add a new user to the group
 - **delUser**(): delete an user from the group
