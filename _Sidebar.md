@@ -1,11 +1,11 @@
 ## /index:
 
 - [[Classes|Classes]]
-	- Obj
-		- UserObject
-		- GroupObject
-	- Entity
-		- User
-		- Group
+	- [[Obj|Classes#Obj]]
+		- [[UserObject|Classes#UserObject]]
+		- [[GroupObject|Classes#GroupObject]]
+	- [[Entity|Classes#Entity]]
+		- [[User|Classes#User]]
+		- [[Group|Classes#Group]]
 
 - [[Errors|Errors]]
