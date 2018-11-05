@@ -1,5 +1,5 @@
 ### Auth
-It's an [static class] (all the methods are static)
+It's an static class (all the methods are static)
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
 All methods are static(#methods), and:
