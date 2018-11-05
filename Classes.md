@@ -158,7 +158,7 @@ The same as [Entity](#methods-3), and:
 - **addAdmin**(User u): set an user as the administrator of the group
 - **delGroup**(): delete group
 
-### AUTH
+### Auth
 It's an [static class] (all the methods are static)
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
