@@ -9,3 +9,4 @@
 		- [[Group|Classes#Group]]
 
 - [[Errors|Errors]]
+- [[Auth | Auth]]
