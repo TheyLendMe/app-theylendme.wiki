@@ -32,7 +32,7 @@ It's an [abstract class](https://www.dartlang.org/guides/language/language-tour#
 	- a short description about it
 	- how many of it there are
 	- its nice-looking image
-- **List<Obj> getObjects**(): _**static**_ we get all the possible objects from the database 
+- List<Obj> **getObjects**(): _**static**_ we get all the possible objects from the database 
 
 ### UserObject
 This class [extends](https://www.dartlang.org/guides/language/language-tour#extending-a-class) from Obj.
