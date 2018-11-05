@@ -19,6 +19,7 @@ It's an [abstract class](https://www.dartlang.org/guides/language/language-tour#
 	- an ID parameter (idRequest, idLoan, ...)
 - Entity **owner**: either a User or a Group
 - ObjType **_type**: either USER_OBJECT or GROUP_OBJECT
+- int **_amount**: the of items associated with that object
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):
 - **claimObj**({String claimMsg}): request someone (User or Group) to return one of your objects. claimMsg optional
@@ -31,6 +32,7 @@ It's an [abstract class](https://www.dartlang.org/guides/language/language-tour#
 	- a short description about it
 	- how many of it there are
 	- its nice-looking image
+- **List<Obj> getObjects**(): _**static**_ we get all the possible objects from the database 
 
 ### UserObject
 This class [extends](https://www.dartlang.org/guides/language/language-tour#extending-a-class) from Obj.
@@ -47,6 +49,7 @@ Its [constructor](https://www.dartlang.org/guides/language/language-tour#constru
 	- String **desc**: a short description about the object
 	- String **image**: object's nice-looking image. Its [default value](https://www.dartlang.org/guides/language/language-tour#default-parameter-values) is null
 	- ObjState **objState**: class that stores the object's state and any ID parameter it would need.
+        - int amount: the amount of items associated with that object
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
 The same as [Obj](#methods).
@@ -125,6 +128,8 @@ The same as [Entity](#methods-3), and:
 	- bool autolan: let group's members to borrow its objects automatically. False by default
 	- bool private: group's visibility. False by default
 - **joinGroup**(): join an existing group
+- List<Obj> **getMyRequests**(): get the request that i have made to other objects
+- List<Obj> **getMyClaims**(): get the claims that they have made to me.
 
 ### Group
 This class [extends](https://www.dartlang.org/guides/language/language-tour#extending-a-class) from Entity.
