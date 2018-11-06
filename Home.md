@@ -9,3 +9,5 @@ First alpha version will be released soon. ¡Stay tuned for it!
 
 - [[Errors|Errors]]
 
+- [[Auth|Auth]]
+
