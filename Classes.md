@@ -163,9 +163,6 @@ The same as [Entity](#methods-3), and:
 - **delGroup**(): delete group
 
 
-- [ObjState](#objState)
-	- [GroupObjState](#groupObjState)
-
 ## ObjState 
 Is a class used for knowing the actual state of an Obj. The obj could be LENT, REQUESTED, CLAIMED OR DEFAULT (StateOfObject)
 
