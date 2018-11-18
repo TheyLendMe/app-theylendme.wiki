@@ -8,6 +8,8 @@
 - [Entity](#entity)
 	- [User](#user)
 	- [Group](#group)
+- [ObjState](#objState)
+	- [GroupObjState](#groupObjState)
 
 ## Obj
 It's an [abstract class](https://www.dartlang.org/guides/language/language-tour#abstract-classes).
