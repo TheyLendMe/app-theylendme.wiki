@@ -164,10 +164,6 @@ The same as [Entity](#methods-3), and:
 
 
 
-ObjState:
-
-# Classes
-
 ## /index:
 
 
