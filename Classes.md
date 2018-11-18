@@ -73,7 +73,11 @@ Its [constructor](https://www.dartlang.org/guides/language/language-tour#constru
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):  
 The same as [Obj](#methods), and:
 
-- **groupObjectRequest**(): //TODO
+- **requestAsAMember**(): request an object from your group. Optional parameters are amount (default is 1), msg and context.
+- **requestAsAUser**(): request an object from other grpup as a User. Optional parameters are amount (default is 1), msg and context.
+- **requestAsAUser**(): request an object from other grpup as a User. Optional parameters are amount (default is 1), msg and context.
+- **requestObj**(): (IMPORTANT OVERRIDE) request an object from other group as a Group. You must pass the requester group. Optional parameters are amount (default is 1), msg and context.
+	
 
 ## Entity
 It's an [abstract class](https://www.dartlang.org/guides/language/language-tour#abstract-classes).
