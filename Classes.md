@@ -214,8 +214,8 @@ This class [extends](https://www.dartlang.org/guides/language/language-tour#exte
 -Mandatory parametes:
 -[Optional named parameters](https://www.dartlang.org/guides/language/language-tour#optional-named-parameters):
 	-THE SAME AS #ObjState
-	-#User **actualUser** 
-	-#User **nextUser** 
+	-##User **actualUser** 
+	-##User **nextUser** 
 
 ##### [Methods](https://www.dartlang.org/guides/language/language-tour#methods):
 -getters and setters
