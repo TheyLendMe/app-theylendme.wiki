@@ -7,7 +7,7 @@
 	- [[Entity|Classes#Entity]]
 		- [[User|Classes#User]]
 		- [[Group|Classes#Group]]
-        - [[ObjState|Classes#ObjState]]
+       - [[ObjState|Classes#ObjState]]
 		- [[GroupObjState|Classes#GroupObjState]]
 
 - [[Errors|Errors]]
