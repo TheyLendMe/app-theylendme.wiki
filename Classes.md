@@ -163,10 +163,6 @@ The same as [Entity](#methods-3), and:
 - **delGroup**(): delete group
 
 
-
-## /index:
-
-
 - [ObjState](#objState)
 	- [GroupObjState](#groupObjState)
 
