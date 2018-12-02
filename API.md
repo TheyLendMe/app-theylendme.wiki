@@ -1,7 +1,7 @@
 ## /index:
 
 - [1 Usuarios](#usuarios)
-1.1 Acciones de usuarios
+    -[1.1 Acciones de usuarios](#acciones)
   1.1.1 Gestión de usuarios
         1.1.1.1 Login/Register
         1.1.1.2 Modificar perfil de usuario
