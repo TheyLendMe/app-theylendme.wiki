@@ -4,11 +4,18 @@
 	- [1.1 Acciones de usuarios](#accionesusuario)  
 		- [1.1.1 Gestión de usuarios](#gestionusuario)  
 			- [1.1.1.1 Login/Register](#login)  
-  
+			- [1.1.1.2 Modificar perfil de usuario](#modificarperfilusuario)
+			- [TODO 1.1.1.3 Borrar usuario](#borrarusuario)  
+		- [1.1.2 Gestión de objetos](#)  
+			- []()  
+			- []()   
+			- []()  
+			- []()  
+			- []()  
+			- []()  
+			- []()  
 
-        1.1.1.2 Modificar perfil de usuario
-        TODO 1.1.1.3 Borrar usuario
-      1.1.2 Gestión de objetos
+
         1.1.2.1 Crear objeto
         1.1.2.2 Modificar propiedades de objeto
         1.1.2.3 Borrar objeto
