@@ -7,23 +7,23 @@
 			- [1.1.1.2 Modificar perfil de usuario](#modificarperfilusuario)
 			- [TODO 1.1.1.3 Borrar usuario](#borrarusuario)  
 		- [1.1.2 Gestión de objetos](#)  
-			- []()  
-			- []()   
-			- []()  
-			- []()  
-			- []()  
-			- []()  
-			- []()  
+			- [1.1.2.1 Crear objeto](#)  
+			- [1.1.2.2 Modificar propiedades de objeto](#)   
+			- [1.1.2.3 Borrar objeto](#)  
+			- [1.1.2.4 Solicitar objeto](#)  
+			- [1.1.2.5 Aceptar solicitud](#)  
+			- [1.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
+			- [1.1.2.7 Reclamar un préstamo](#)  
+			- [1.1.2.8 Devolver un objeto](#)  
 
-
-        1.1.2.1 Crear objeto
-        1.1.2.2 Modificar propiedades de objeto
-        1.1.2.3 Borrar objeto
-        1.1.2.4 Solicitar objeto
-        1.1.2.5 Aceptar solicitud
-        1.1.2.6 Rechazar/Borrar solicitud de préstamo
-        1.1.2.7 Reclamar un préstamo
-        1.1.2.8 Devolver un objeto
+        
+        
+        
+        
+        
+        
+        
+       
     1.2 Getters de usuarios
       1.2.1 Sin autentificación
         1.2.1.1 Ver objetos
