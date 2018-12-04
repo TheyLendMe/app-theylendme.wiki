@@ -110,3 +110,172 @@
 	- nicknameType, emailType, infoType, tfnoType  
 	- existingUser (just in register. should not happen)  
 	- registerError (just in register, should not happen)  
+
+## 1.1.1.2 Modificar perfil de usuario
+- Function : /app/updateUser  
+- Descripción :  
+	- Permite modificar los campos del perfil de un usuario. Tras autentificarse el usuario puede editar su perfil.
+- INPUT  
+	Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : fieldName : Campos a actualizar del perfil de usuario  
+		- POST : fieldValue : Valores de cada uno de los campos especificados anteriormente  
+		- FILE : image : Imagen de perfil de usuario  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- fieldNameType, fieldValueType  
+	- auth  
+	- array, arrayLength, Type, + (fieldType) where field could be each of the fields requested for the update  
+	- Image size  
+	- Image ext  
+	- directory  
+	- imageSaving  
+	- emptyUpdate  
+
+## TODO 1.1.1.3 Borrar usuario  
+
+## 1.1.2.1 Crear objeto  
+- Function : /app/createObject  
+- Descripción :  
+	- Permite crear un objeto que pertenece al usuario. Estos objetos son de visibilidad pública. Pueden especificarse los atributos del objeto durante su creación.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+	- Opcionales :  
+		- POST : name : nombre del objeto.  
+		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
+		- POST : desc : descripción del objeto  
+		- FILE : image : imagen asociada al objeto. Formatos png, jpg y jpeg permitidos  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- nameType, amountType, descType  
+	- auth  
+	- imageSize  
+	- imageExt  
+	- directory  
+	- imageSaving  
+	- invalidData  
+
+## 1.1.2.2 Modificar propiedades de objeto  
+- Function : /app/updateObject  
+- Descripción :  
+	- Permite modificar las propiedades de un objeto. Tras autentificarse el usuario puede editar los campos del objeto que especifique.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : id numerico del objeto  
+		- POST : fieldName : Campos a actualizar del objeto  
+		- POST : fieldValue : Valores de cada uno de los campos especificados anteriormente  
+		- FILE : image : Imagen del objeto  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjecType, idObject  
+	- fieldNameType, fieldValueType  
+	- auth, invalidData, permission  
+	- array, arrayLength, Type, + (fieldType) where field could be each of the fields requested for the update  
+	- Image size, Image ext, directory, imageSaving  
+	- emptyUpdate
+
+## 1.1.2.3 Borrar objeto  
+- Function : /app/deleteObject  
+- Descripción :  
+	- Permite borrar el objeto de un usuario a partir de su id. Esta funcion borra en cascada tanto peticiones, préstamos como reclamaciones y fotos.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : id numerico del objeto  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjecType, idObject  
+	- auth, invalidData, permission  
+
+## 1.1.2.4 Solicitar objeto  
+- Function : /app/requestObject  
+- Descripción :  
+	- Permite solicitar un objeto. El dueño de dicho objeto verá la solicitud y podrá decidir si aceptarla o no. No se puede solicitar el mismo objeto mas de una vez, ni se pueden solicitar a uno mismo. En la solicitud se debe especificar el id del objeto, y será opcional añadir una cantidad (por defecto 1) y un mensaje junto con la solicitud para que lo lea el dueño del objeto. La solicitud se realiza a nombre del usuario que se autentifique para ejecutar esta función.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : identificador numerico del objeto.  
+	- Opcionales :  
+		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
+		- POST : requestMsg : Mensaje emitido junto con la solicitud del préstamo  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- idObjectType  
+	- idObject  
+	- amountType, requestMsgType  
+	- auth  
+	- invalidData  
+	- yourself  
+
+## 1.1.2.5 Aceptar solicitud  
+- Function : /app/lendObject  
+- Descripción :  
+	- Permite aceptar una solicitud de préstamo de un objeto, a partir del id de dicha solicitud. Se acepta por parte del dueño del objeto, el prestado de la cantidad solicitada por el otro usuario. Los objetos pasaran a estar bajo custodia del solicitante hasta que el dueño los califique como devueltos. No se puede aceptar una solicitud prestando menor numero de objetos del solicitado, ni permite aceptarla si no se dispone de dicha cantidad.  
+- INPUT  
+	Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idRequest : identificador numerico de la solicitud a aceptar  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- idRequestType  
+	- idRequest  
+	- auth  
+	- invalidData  
+	- permission  
+	- amount  
+	- invalidData  
+
+## 1.1.2.6 Rechazar/Borrar solicitud de préstamo  
+- Function : /app/deleteRequest  
+	- Descripción :  
+		- Permite cancelar o rechazar una solicitud de préstamo a partir de su id. Si se ejecuta por el dueño del objeto solicitado, se rechaza dicha solicitud. Si se ejecuta por el usuario que realizo la solitud, esta es cancelada  
+- INPUT  
+	Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idRequest : identificador numerico de la solicitud a cancelar/rechazar  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- idRequestType  
+	- idRequest  
+	- auth  
+	- invalidData  
+	- permission  
+
