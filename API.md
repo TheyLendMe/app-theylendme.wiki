@@ -85,7 +85,8 @@
 - [3 Información adicional sobre las variables INPUT](#)          
 - [4 Información adicional sobre los errores](#)  
 
-###1.1.1.1 Login/Register
+
+## 1.1.1.1 Login/Register
 - Function : /app/login  
 - Descripción : 
 	- Permite registrarse en la aplicación y autentificar a un usuario a partir de un id y token de firebase auth. El hecho de registro o login es transparente de cara al usuario. En la respuesta se informa del tipo de operación realizada. Se pueden especificar los campos de usuario en caso de un registro.
