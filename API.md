@@ -292,3 +292,103 @@
 	- invalidData  
 	- permission  
 
+## 2.1.1.1 Crear un grupo  
+- Funcion : /app/createGroup  
+- Descripción :  
+	- Permite crear un grupo de usuarios para compartir un inventario común. Requiere autentificación. Pueden especificarse los atributos del grupo durante su creación.
+- INPUT
+	- Obligatorios  
+		- POST : idUser  
+		- POST : token  
+	- Opcionales  
+		- POST : private
+		- POST : groupName  
+		- POST : autoloan  
+		- POST : email  
+		- POST : tfno  
+		- POST : info  
+		- FILE : image  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- privateType, groupNameType, autoloanType, emailType, tfnoType, infoType  
+	- auth  
+	- invalidData  
+	- Image size, Image ext, directory, imageSaving, imageSaving2  
+
+## 2.1.2.2 Modificar propiedades de objeto  
+- Funcion : /app/updateGroup
+- Descripción :  
+	- Permite actualizar las propiedades tanto visibles como invisibles de un grupo. Requiere la autentificacion de un administrador de dicho grupo y el id del grupo correspondiente  
+- INPUT  
+	- POST : idUser  
+	- POST : token  
+	- POST : idGroup  
+	- POST : fieldName  
+	- POST : fieldValue  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- fieldName, fieldNameType  
+	- fieldValue, fieldValueType  
+	- auth, invalidData, permission
+	- array, arrayLength, Type, + (fieldType) where field could be each of the fields requested for the update  
+	- Image size, Image ext, directory, imageSaving  
+	- emptyUpdate  
+
+## 2.1.1.3 Borrar groupo  
+- Funcion : /app/deleteGroup  
+- Descripción : 
+	- Permite borrar un grupo si se es admin del mismo. Borra todos los objetos, miembros, fotos, reclamaciones y prestamos asociados.
+- INPUT  
+	- POST : idUser  
+	- POST : token  
+	- POST : idGroup  
+-Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- auth  
+	- invalidData  
+	- permission  
+
+## 2.1.1.4 Solicitar unirse a un grupo  
+- Funcion : /app/joinRequest
+- Descripción :  
+	- Permite realizar una petición de acceso a un grupo. Algun admin de dicho grupo tendrá que aceptar la solicitud para acceder. La peticion puede ser cancelada por el usuario que la solicita o rechazada por algun admin.
+- INPUT  
+	- POST : idUser  
+	- POST : token  
+	- POST : idGroup  
+-Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- auth  
+	- invalidData  
+	- member  
+	- requested  
+	- invalidData  
+
+## 2.1.1.5 Aceptar solicitud de acceso  
+- Funcion : /app/validateMember  
+- Descripción :  
+	- Permite aceptar la solicitud de acceso de un usuario. Requiere autentificacion de un administrador y el id de la peticion de acceso.
+- INPUT  
+	- POST : idUser  
+	- POST : token  
+	- POST : idRequest  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idRequest, idRequestType  
+	- auth  
+	- invalidData  
+	- permission  
+	- invalidData  
