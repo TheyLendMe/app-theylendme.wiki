@@ -116,7 +116,7 @@
 - Descripción :  
 	- Permite modificar los campos del perfil de un usuario. Tras autentificarse el usuario puede editar su perfil.
 - INPUT  
-	Obligatorios :  
+	- Obligatorios :  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
 		- POST : fieldName : Campos a actualizar del perfil de usuario  
@@ -238,7 +238,7 @@
 - Descripción :  
 	- Permite aceptar una solicitud de préstamo de un objeto, a partir del id de dicha solicitud. Se acepta por parte del dueño del objeto, el prestado de la cantidad solicitada por el otro usuario. Los objetos pasaran a estar bajo custodia del solicitante hasta que el dueño los califique como devueltos. No se puede aceptar una solicitud prestando menor numero de objetos del solicitado, ni permite aceptarla si no se dispone de dicha cantidad.  
 - INPUT  
-	Obligatorios  
+	- Obligatorios  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a aceptar  
@@ -262,7 +262,7 @@
 	- Descripción :  
 		- Permite cancelar o rechazar una solicitud de préstamo a partir de su id. Si se ejecuta por el dueño del objeto solicitado, se rechaza dicha solicitud. Si se ejecuta por el usuario que realizo la solitud, esta es cancelada  
 - INPUT  
-	Obligatorios  
+	- Obligatorios  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a cancelar/rechazar  
@@ -275,6 +275,54 @@
 	- invalidUser  
 	- idRequestType  
 	- idRequest  
+	- auth  
+	- invalidData  
+	- permission  
+
+## 1.1.2.7 Reclamar un préstamo  
+- Function : /app/claimObject  
+- Descripción :  
+	- Permite reclamar un préstamo realizado. El usuario que recibió el objeto recibira dicha reclamación. La reclamacion debe realizarla el dueño del objeto a partir del id del préstamo en cuestión. Opcionalmente puede añadirse un mensaje asociado a la reclamación.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idLoan : identificador numerico del préstamo a reclamar  
+	- Opcionales :  
+		- POST : claimMsg : Mensaje emitido junto con la reclamacion del préstamo  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- idLoanType  
+	- idLoan  
+	- claimMsgType  
+	- auth  
+	- invalidData  
+	- permission  
+	- invalidData  
+
+## 1.1.2.8 Devolver un objeto  
+- Function : /app/returnLendedObject  
+- Descripción :  
+	- Permite realizar la devolucion de un objeto a partir del id del préstamo. Esta devolucion debe solicitarla el dueño del objeto a devolver.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idLoan : identificador numerico del préstamo a reclamar  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- idLoanType  
+	- idLoan  
 	- auth  
 	- invalidData  
 	- permission  
