@@ -145,10 +145,10 @@
 - Descripción :  
 	- Permite crear un objeto que pertenece al usuario. Estos objetos son de visibilidad pública. Pueden especificarse los atributos del objeto durante su creación.  
 - INPUT  
-	- Obligatorios :  
+	- Obligatorios  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
-	- Opcionales :  
+	- Opcionales   
 		- POST : name : nombre del objeto.  
 		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
 		- POST : desc : descripción del objeto  
@@ -238,7 +238,7 @@
 - Descripción :  
 	- Permite aceptar una solicitud de préstamo de un objeto, a partir del id de dicha solicitud. Se acepta por parte del dueño del objeto, el prestado de la cantidad solicitada por el otro usuario. Los objetos pasaran a estar bajo custodia del solicitante hasta que el dueño los califique como devueltos. No se puede aceptar una solicitud prestando menor numero de objetos del solicitado, ni permite aceptarla si no se dispone de dicha cantidad.  
 - INPUT  
-	Obligatorios :  
+	Obligatorios  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a aceptar  
@@ -262,7 +262,7 @@
 	- Descripción :  
 		- Permite cancelar o rechazar una solicitud de préstamo a partir de su id. Si se ejecuta por el dueño del objeto solicitado, se rechaza dicha solicitud. Si se ejecuta por el usuario que realizo la solitud, esta es cancelada  
 - INPUT  
-	Obligatorios :  
+	Obligatorios  
 		- POST : idUser : id de firebase auth  
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a cancelar/rechazar  
