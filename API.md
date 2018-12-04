@@ -100,12 +100,9 @@
 		- POST : tfno : telefono de usuario visible para otros usuarios.  
 		- POST : info : informacion de usuario visible para otros usuarios.  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
 	- verifyEmail  
 	- nicknameType, emailType, infoType, tfnoType  
 	- existingUser (just in register. should not happen)  
@@ -123,19 +120,13 @@
 		- POST : fieldValue : Valores de cada uno de los campos especificados anteriormente  
 		- FILE : image : Imagen de perfil de usuario  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
 	- fieldNameType, fieldValueType  
 	- auth  
 	- array, arrayLength, Type, + (fieldType) where field could be each of the fields requested for the update  
-	- Image size  
-	- Image ext  
-	- directory  
-	- imageSaving  
+	- Image size, Image ext, directory, imageSaving  
 	- emptyUpdate  
 
 ## TODO 1.1.1.3 Borrar usuario  
@@ -154,18 +145,12 @@
 		- POST : desc : descripción del objeto  
 		- FILE : image : imagen asociada al objeto. Formatos png, jpg y jpeg permitidos  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
 	- nameType, amountType, descType  
 	- auth  
-	- imageSize  
-	- imageExt  
-	- directory  
-	- imageSaving  
+	- imageSize, imageExt, directory, imageSaving  
 	- invalidData  
 
 ## 1.1.2.2 Modificar propiedades de objeto  
@@ -220,14 +205,10 @@
 		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
 		- POST : requestMsg : Mensaje emitido junto con la solicitud del préstamo  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
-	- idObjectType  
-	- idObject  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjectType, idObject  
 	- amountType, requestMsgType  
 	- auth  
 	- invalidData  
@@ -243,14 +224,10 @@
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a aceptar  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
-	- idRequestType  
-	- idRequest  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idRequestType, idRequest  
 	- auth  
 	- invalidData  
 	- permission  
@@ -267,14 +244,10 @@
 		- POST : token : private token de firebase auth  
 		- POST : idRequest : identificador numerico de la solicitud a cancelar/rechazar  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
-	- idRequestType  
-	- idRequest  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idRequestType, idRequest  
 	- auth  
 	- invalidData  
 	- permission  
@@ -291,14 +264,10 @@
 	- Opcionales :  
 		- POST : claimMsg : Mensaje emitido junto con la reclamacion del préstamo  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
-	- idLoanType  
-	- idLoan  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idLoanType, idLoan  
 	- claimMsgType  
 	- auth  
 	- invalidData  
@@ -315,14 +284,10 @@
 		- POST : token : private token de firebase auth  
 		- POST : idLoan : identificador numerico del préstamo a reclamar  
 - Errores  
-	- idUserType  
-	- idUser  
-	- tokenType  
-	- token  
-	- invalidToken  
-	- invalidUser  
-	- idLoanType  
-	- idLoan  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idLoanType, idLoan  
 	- auth  
 	- invalidData  
 	- permission  
