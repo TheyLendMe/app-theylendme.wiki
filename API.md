@@ -90,3 +90,12 @@
 - Function : /app/login  
 - Descripción : 
 	- Permite registrarse en la aplicación y autentificar a un usuario a partir de un id y token de firebase auth. El hecho de registro o login es transparente de cara al usuario. En la respuesta se informa del tipo de operación realizada. Se pueden especificar los campos de usuario en caso de un registro.
+- INPUT :  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+	- Opcionales : (solo aplica en registros)  
+		- POST : nickname : nickname de usuario para la app, si no se especifica utilizara la parte anterior al @ del correo utilizado  
+		- POST : email : email del usuario visible para otros usuarios de la app. Si no se especifica utilizara el utilizado en el registro  
+		- POST : tfno : telefono de usuario visible para otros usuarios.  
+		- POST : info : informacion de usuario visible para otros usuarios.  
