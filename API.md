@@ -99,3 +99,14 @@
 		- POST : email : email del usuario visible para otros usuarios de la app. Si no se especifica utilizara el utilizado en el registro  
 		- POST : tfno : telefono de usuario visible para otros usuarios.  
 		- POST : info : informacion de usuario visible para otros usuarios.  
+- Errores  
+	- idUserType  
+	- idUser  
+	- tokenType  
+	- token  
+	- invalidToken  
+	- invalidUser  
+	- verifyEmail  
+	- nicknameType, emailType, infoType, tfnoType  
+	- existingUser (just in register. should not happen)  
+	- registerError (just in register, should not happen)  
