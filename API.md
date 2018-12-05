@@ -15,6 +15,9 @@
 			- [1.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [1.1.2.7 Reclamar un préstamo](#)  
 			- [1.1.2.8 Devolver un objeto](#)  
+			- [TODO 1.1.2.9 Añadir un tag a un objeto](#)  
+			- [TODO 1.1.2.10 Eliminar un tag de un objeto](#)  
+			- [TODO 1.1.2.11 Buscar objetos por tag](#)  
 	- 1.2 Getters de usuarios  
 		- 1.2.1 Sin autentificación  
 			- [1.2.1.1 Ver objetos](#)  
@@ -38,6 +41,9 @@
       				- [1.2.3.4.1 Ver reclamaciones al usuario](#)  
       				- [1.2.3.4.2 Ver reclamaciones del usuario](#)  
       				- [1.2.3.4.3 Ver reclamaciones (ambas)](#)  
+			- [TODO 1.1.2.11 Ver los tags de un objeto](#)  
+			- [TODO 1.1.2.13 Ver historial de un objeto](#)  
+			- [TODO 1.1.2.14 Ver historial completo](#)  
 - 2 Grupos  
 	- 2.1 Acciones de grupos  
 		- 2.1.1 Gestión de grupos  
