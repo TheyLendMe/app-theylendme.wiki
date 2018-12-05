@@ -23,8 +23,7 @@
 			- 1.2.1.2 Ver objetos de un usuario ¿FIXME? Requerir auth?  
 				- [1.2.1.2.1 Ver objetos](#)  
 				- [FIXME 1.2.1.2.2 Ver objetos v2](#)  
-			- [1.2.1.3 Ver grupos de un usuario ¿FIXME? requerir autentificación?](#)  
-			- [TODO 1.2.1.4 Buscar objetos por tag](#)  
+			- [TODO 1.2.1.3 Buscar objetos por tag](#)  
 		- 1.2.2 Con autentificación de cualquier usuario  
 			- [1.2.2.1 Ver info del usuario](#)  
 			- [TODO 1.2.2.2 Ver estadisticas de usuario](#)  
