@@ -20,7 +20,7 @@
 	- 1.2 Getters de usuarios  
 		- 1.2.1 Sin autentificación  
 			- [1.2.1.1 Ver objetos](#)  
-			- 1.2.1.2 Ver objetos de un usuario ¿FIXME? Requerir auth?  
+			- 1.2.1.2 Ver objetos de un usuario  
 				- [1.2.1.2.1 Ver objetos](#)  
 				- [1.2.1.2.2 Ver objetos v2](#)  
 			- [TODO 1.2.1.3 Buscar objetos por tag](#)  
