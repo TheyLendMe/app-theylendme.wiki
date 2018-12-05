@@ -20,7 +20,7 @@
 	- 1.2 Getters de usuarios  
 		- 1.2.1 Sin autentificación  
 			- [1.2.1.1 Ver objetos](#)  
-			- [1.2.1.2 Ver objetos de un usuario ¿FIXME? Requerir auth?](#)  
+			- 1.2.1.2 Ver objetos de un usuario ¿FIXME? Requerir auth?  
 				- [1.2.1.2.1 Ver objetos](#)  
 				- [FIXME 1.2.1.2.2 Ver objetos v2](#)  
 			- [1.2.1.3 Ver grupos de un usuario ¿FIXME? requerir autentificación?](#)  
@@ -30,18 +30,18 @@
 			- [TODO 1.2.2.2 Ver estadisticas de usuario](#)  
 		- 1.2.3 Con autentificación del usuario a ver (Privados)  
 			- [1.2.3.1 Ver inventario del usuario](#)  
-      			- [FIXME 1.2.3.2 Ver solicitudes de préstamo](#)  
-      				- [1.2.3.2.1 Ver solicitudes al usuario](#)  
-      				- [1.2.3.2.2 Ver solicitudes del usuario](#)  
-      				- [1.2.3.2.3 Ver solicitudes (ambas)](#)  
-      			- [FIXME 1.2.3.3 Ver préstamos realizados](#)  
-      				- [1.2.3.3.1 Ver préstamos al usuario](#)  
-      				- [1.2.3.3.2 Ver préstamos del usuario](#)  
-      				- [1.2.3.3.3 Ver préstamos (ambos)](#)  
-      			- [FIXME 1.2.3.4 Ver reclamaciones](#)  
-      				- [1.2.3.4.1 Ver reclamaciones al usuario](#)  
-      				- [1.2.3.4.2 Ver reclamaciones del usuario](#)  
-      				- [1.2.3.4.3 Ver reclamaciones (ambas)](#)  
+			- FIXME 1.2.3.2 Ver solicitudes de préstamo  
+				- [1.2.3.2.1 Ver solicitudes al usuario](#)  
+				- [1.2.3.2.2 Ver solicitudes del usuario](#)  
+				- [1.2.3.2.3 Ver solicitudes (ambas)](#)  
+			- FIXME 1.2.3.3 Ver préstamos realizados  
+				- [1.2.3.3.1 Ver préstamos al usuario](#)  
+				- [1.2.3.3.2 Ver préstamos del usuario](#)  
+				- [1.2.3.3.3 Ver préstamos (ambos)](#)  
+			- FIXME 1.2.3.4 Ver reclamaciones  
+				- [1.2.3.4.1 Ver reclamaciones al usuario](#)  
+				- [1.2.3.4.2 Ver reclamaciones del usuario](#)  
+				- [1.2.3.4.3 Ver reclamaciones (ambas)](#)  
 			- [TODO 1.2.3.5 Ver los tags de un objeto](#)  
 			- [TODO 1.2.3.6 Ver historial de un objeto](#)  
 			- [TODO 1.2.3.7 Ver historial completo](#)  
