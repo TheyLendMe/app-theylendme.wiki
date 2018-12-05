@@ -396,3 +396,99 @@
 	- invalidData  
 	- permission  
 	- invalidData  
+
+## TODO 2.1.1.6 Rechazar/Borrar solicitud de acceso del grupo  
+
+## 2.1.1.7 Obtener código de acceso  
+- Funcion : /app/getPrivateCode  
+- Descripción :  
+	- Permite obtener un codigo de acceso directo a un grupo. Este codigo puede ser generado por cualquier admin de un grupo en esta peticion. Cualquier usuario registrado que suministre este codigo será unido al grupo correspondiente directamente.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- auth  
+	- permission  
+
+## 2.1.1.8.1 Como usuario registrado en la app  
+- Funcion : /app/joinByPrivateCode  
+- Descripción :  
+	- Permite a un usuario en posesion de un codigo de acceso valido unirse al grupo correspondiente. Requiere además de dicho codigo, autentificación del usuario que realiza la operación.
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+		- POST : privateCode  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- privateCode, privateCodeType  
+	- auth  
+	- invalidCode  
+
+## TODO 2.1.1.8.2 Login + acceso al grupo (link para whatsapp)  
+
+## 2.1.1.9 Abandonar un grupo  
+- Funcion : /app/leaveGroup  
+- Descripción :  
+	- Permite abandonar un grupo. Si al abandonar el grupo el usuario era el ultimo miembro, el grupo el eliminado con todas sus acciones correspondientes. Si el usuario era el ultimo admin de dicho grupo, se escojerá a un usuario aleatoriamente y se le hará administrador.  
+- INPUT :  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- auth  
+	- invalidData  
+	- permission  
+
+## 2.1.1.10 Expulsar de un grupo  
+- Funcion :  
+- Descripción :  
+	- Permite expulsar a un usuario del grupo. Requiere la autentificación de un administrador y suministrar su id de miembro de dicho grupo. En esta petición se permite la expulsión de otro administrador.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+		- POST : idMember  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idMember, idMemberType  
+	- auth  
+	- invalidData  
+	- permission  
+
+## 2.1.1.11 Hacer admin de grupo a otro miembro  
+- Funcion : /app/upgradeToAdmin  
+- Descripcion :  
+	- Permite hacer admin a otro usuario de un grupo. A partir del id de miembro del otro usuario, y del id de grupo en cuestion, junto con la autentificación de uno de los administradores del grupo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+		- POST : idMember  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idMember, idGroup, idMemberType, idGroupType  
+	- auth  
+	- permission  
+	- invalidData  
+
+## TODO 2.1.1.12 Degradar un admin a miembro  
+
