@@ -80,6 +80,7 @@
 		- 2.2.2 Con autentificación de cualquier usuario  
 			- [2.2.2.1 Ver información del grupo (grupos públicos)](#)  
 			- [TODO 2.2.2.2 Ver objetos del grupo (grupos públicos)](#)  
+			- [TODO 2.2.2.3 Ver grupos (publicos) de un usuario](#)  
 		- 2.2.3 Con autentificación de un usuario autorizado  
 			- [2.2.3.1 Ver solicitudes de acceso al grupo](#)  
 			- [2.2.3.2 Ver miembros de un grupo](#)  
