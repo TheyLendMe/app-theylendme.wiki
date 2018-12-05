@@ -1,6 +1,6 @@
 ## /index:
 
-- [1 Usuarios](#usuarios)  
+- 1 Usuarios  
 	- [1.1 Acciones de usuarios](#accionesusuario)  
 		- [1.1.1 Gestión de usuarios](#gestionusuario)  
 			- [1.1.1.1 Login/Register](#login)  
