@@ -27,6 +27,7 @@
       			- [1.2.1.3 Ver grupos de un usuario ¿FIXME? requerir autentificación?](#)  
       		- 1.2.2 Con autentificación de cualquier usuario  
       			- [1.2.2.1 Ver info del usuario](#)  
+			- [TODO 1.1.2.15 Ver estadisticas de usuario](#)  
       		- 1.2.3 Con autentificación del usuario a ver (Privados)  
       			- [1.2.3.1 Ver inventario del usuario](#)  
       			- [FIXME 1.2.3.2 Ver solicitudes de préstamo](#)  
