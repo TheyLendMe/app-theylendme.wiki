@@ -54,6 +54,7 @@
 			- [2.1.1.9 Abandonar un grupo](#)  
 			- [2.1.1.10 Expulsar de un grupo](#)  
 			- [2.1.1.11 Hacer admin de grupo a otro miembro](#)  
+			- [2.1.1.12 Degradar un admin a miembro](#)  
 		- [2.1.2 Gestión de objetos en grupo](#)  
 			- [2.1.2.1 Crear objeto](#)  
 			- [2.1.2.2 Modificar propiedades de objeto](#)  
