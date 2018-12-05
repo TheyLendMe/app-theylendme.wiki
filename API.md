@@ -83,13 +83,14 @@
 		- 2.2.3 Con autentificación de un usuario autorizado  
 			- [2.2.3.1 Ver solicitudes de acceso al grupo](#)  
 			- [2.2.3.2 Ver miembros de un grupo](#)  
-			- [2.2.3.3 Ver información del grupo (grupos privados)](#)  
-			- [2.2.3.4 Ver inventario del grupo](#)  
-			- [2.2.3.5 Ver objetos del grupo](#)  
-			- [2.2.3.6 Ver solicitudes de préstamo](#)  
-			- [2.2.3.7 Ver préstamos](#)  
-			- [2.2.3.8 Ver reclamaciones](#)  
-			- [TODO 2.2.3.9 Ver grupos de un usuario](#)  
+			- [2.2.3.3 Ver grupos de un usuario](#)  
+			- [2.2.3.4 Ver información del grupo (grupos privados)](#)  
+			- [2.2.3.5 Ver inventario del grupo](#)  
+			- [2.2.3.6 Ver objetos del grupo](#)  
+			- [2.2.3.7 Ver solicitudes de préstamo](#)  
+			- [2.2.3.8 Ver préstamos](#)  
+			- [2.2.3.9 Ver reclamaciones](#)  
+
 - [3 Información adicional sobre las variables INPUT](#)          
 - [4 Información adicional sobre los errores](#)  
 
