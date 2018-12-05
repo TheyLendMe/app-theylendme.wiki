@@ -80,7 +80,6 @@
 		- 2.2.2 Con autentificación de cualquier usuario  
 			- [2.2.2.1 Ver información del grupo (grupos públicos)](#)  
 			- [TODO 2.2.2.2 Ver objetos del grupo (grupos públicos)](#)  
-			- [TODO 2.2.2.3 Ver grupos (publicos) de un usuario](#)  
 		- 2.2.3 Con autentificación de un usuario autorizado  
 			- [2.2.3.1 Ver solicitudes de acceso al grupo](#)  
 			- [2.2.3.2 Ver miembros de un grupo](#)  
@@ -90,6 +89,7 @@
 			- [2.2.3.6 Ver solicitudes de préstamo](#)  
 			- [2.2.3.7 Ver préstamos](#)  
 			- [2.2.3.8 Ver reclamaciones](#)  
+			- [TODO 2.2.3.9 Ver grupos de un usuario](#)  
 - [3 Información adicional sobre las variables INPUT](#)          
 - [4 Información adicional sobre los errores](#)  
 
