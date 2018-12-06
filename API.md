@@ -57,9 +57,9 @@
 			- [2.1.2.2 Modificar propiedades de objeto](#)  
 			- [2.1.2.3 Borrar objeto](#)  
 			- 2.1.2.4 Solicitar objeto  
-				- [2.1.2.4.1 Request as member](#)  
-				- [2.1.2.4.2 Request as group](#)  
-				- [2.1.2.4.3 Request as user](#)  
+				- [2.1.2.4.1 Solicitar objeto como miembro](#)  
+				- [2.1.2.4.2 Solicitar objeto como grupo](#)  
+				- [2.1.2.4.3 Solicitar objeto como usuario](#)  
 			- [2.1.2.5 Aceptar solicitud de préstamo](#)  
 			- [2.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [2.1.2.7 Reclamar un préstamo](#)  
@@ -608,3 +608,48 @@
 
 ## TODO 2.1.1.12 Degradar un admin a miembro  
 
+## 2.1.2.1 Crear objeto  
+
+## 2.1.2.2 Modificar propiedades de objeto  
+
+## 2.1.2.3 Borrar objeto  
+
+## 2.1.2.4.1 Solicitar objeto como miembro  
+
+## 2.1.2.4.2 Solicitar objeto como grupo  
+
+## 2.1.2.4.3 Solicitar objeto como usuario  
+
+## 2.1.2.5 Aceptar solicitud de préstamo  
+
+## 2.1.2.6 Rechazar/Borrar solicitud de préstamo  
+
+## 2.1.2.7 Reclamar un préstamo  
+
+## 2.1.2.8 Devolver un objeto  
+
+## 2.2.1.1 Ver grupos (solo públicos)  
+
+## 2.2.1.2 Ver objetos (solo públicos)  
+
+## 2.2.2.1 Ver información de grupo (grupos públicos)  
+
+## 2.2.2.2 TODO Ver objetos del grupo (grupos públicos)  
+
+## 2.2.3.1 Ver solicitudes de acceso al grupo  
+
+## 2.2.3.2 Ver miembros de un grupo  
+
+## 2.2.3.3 Ver grupos de un usuario  
+
+## 2.2.3.4 Ver informacion de un grupo (grupos privados)  
+
+## 2.2.3.5 Ver inventario de un grupo  
+
+## 2.2.3.6 Ver objetos de un grupo  
+
+## 2.2.3.7 Ver solicitudes de préstamo  
+
+## 2.2.3.8 Ver préstamos  
+
+## 2.2.3.9 Ver reclamaciones  
