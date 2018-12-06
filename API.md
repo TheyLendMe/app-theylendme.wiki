@@ -14,9 +14,10 @@
 			- [1.1.2.5 Aceptar solicitud](#)  
 			- [1.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [1.1.2.7 Reclamar un préstamo](#)  
-			- [1.1.2.8 Devolver un objeto](#)  
-			- [TODO 1.1.2.9 Añadir un tag a un objeto](#)  
-			- [TODO 1.1.2.10 Eliminar un tag de un objeto](#)  
+			- [TODO 1.1.2.8 Borrar reclamación](#)  
+			- [1.1.2.9 Devolver un objeto](#)  
+			- [TODO 1.1.2.10 Añadir un tag a un objeto](#)  
+			- [TODO 1.1.2.11 Eliminar un tag de un objeto](#)  
 	- 1.2 Getters de usuarios  
 		- 1.2.1 Sin autentificación  
 			- [1.2.1.1 Ver objetos](#)  
@@ -63,7 +64,8 @@
 			- [2.1.2.5 Aceptar solicitud de préstamo](#)  
 			- [2.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [2.1.2.7 Reclamar un préstamo](#)  
-			- [2.1.2.8 Devolver un objeto](#)  
+			- [TODO 2.1.2.8 Borrar una reclamación](#)  
+			- [2.1.2.9 Devolver un objeto](#)  
 	- 2.2 Getters de grupos  
 		- 2.2.1 Sin autentificación  
 			- [2.2.1.1 Ver grupos (solo los públicos)](#)  
@@ -274,7 +276,9 @@
 	- permission  
 	- invalidData  
 
-## 1.1.2.8 Devolver un objeto  
+## TODO 1.1.2.8 Borrar reclamación  
+
+## 1.1.2.9 Devolver un objeto  
 - Function : /app/returnLendedObject  
 - Descripción :  
 	- Permite realizar la devolucion de un objeto a partir del id del préstamo. Esta devolucion debe solicitarla el dueño del objeto a devolver.  
@@ -292,9 +296,9 @@
 	- invalidData  
 	- permission  
 
-## TODO 1.1.2.9 Añadir un tag a un objeto  
+## TODO 1.1.2.10 Añadir un tag a un objeto  
 
-## TODO 1.1.2.10 Eliminar un tag de un objeto  
+## TODO 1.1.2.11 Eliminar un tag de un objeto  
 
 ## 1.2.1.1 Ver objetos  
 - Funcion : /app/getObjects  
@@ -762,6 +766,8 @@
 ## 2.1.2.6 Rechazar/Borrar solicitud de préstamo  
 
 ## 2.1.2.7 Reclamar un préstamo  
+
+## TODO 2.1.2.8 Borrar una reclamación  
 
 ## 2.1.2.8 Devolver un objeto  
 
