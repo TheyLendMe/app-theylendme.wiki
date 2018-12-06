@@ -3,11 +3,10 @@ First alpha version will be released soon. ¡Stay tuned for it!
 
 ## Documentation
 
-(Under construction)
-
 - [[Classes|Classes]]
 
 - [[Errors|Errors]]
 
 - [[Auth|Auth]]
 
+- [[API|API]]
