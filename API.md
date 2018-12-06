@@ -609,18 +609,155 @@
 ## TODO 2.1.1.12 Degradar un admin a miembro  
 
 ## 2.1.2.1 Crear objeto  
+- Function : /app/createGObject  
+- Descripción :  
+	- Permite crear un objeto que pertenece al grupo. Estos objetos son de visibilidad pública si el grupo lo es, o privados según el grupo. Pueden especificarse los atributos del objeto durante su creación.  
+- INPUT  
+	- Obligatorios  
+		- POST : idUser  
+		- POST : token  
+		- POST : idGroup  
+	- Opcionales   
+		- POST : name  
+		- POST : amount  
+		- POST : desc  
+		- FILE : image  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroup, idGroupType  
+	- nameType, amountType, descType  
+	- auth  
+	- invalidData, permission  
+	- imageSize, imageExt, directory, imageSaving  
+	- invalidData  
 
 ## 2.1.2.2 Modificar propiedades de objeto  
+- Function : /app/updateGObject  
+- Descripción :  
+	- Permite modificar las propiedades de un objeto. Tras autentificarse el usuario puede editar los campos del objeto que especifique.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : id numerico del objeto  
+		- POST : fieldName : Campos a actualizar del objeto  
+		- POST : fieldValue : Valores de cada uno de los campos especificados anteriormente  
+		- FILE : image : Imagen del objeto  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjecType, idObject  
+	- fieldNameType, fieldValueType  
+	- auth, invalidData, permission  
+	- array, arrayLength, Type, + (fieldType) where field could be each of the fields requested for the update  
+	- Image size, Image ext, directory, imageSaving  
+	- emptyUpdate  
 
 ## 2.1.2.3 Borrar objeto  
+- Function : /app/deleteObject  
+- Descripción :  
+	- Permite borrar el objeto de un usuario a partir de su id. Esta funcion borra en cascada tanto peticiones, préstamos como reclamaciones y fotos.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : id numerico del objeto  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjecType, idObject  
+	- auth, invalidData, permission  
 
 ## 2.1.2.4.1 Solicitar objeto como miembro  
-
+- Función : /app/intraRequest  
+- Descripción :  
+	- Permite realizar una solicitud de préstamo a un grupo del que se es miembro. En caso de ser el usuario administrador, o estar configurado con autoloan a true, se realiza el préstamo en lugar de la petición. En caso contrario, dicha petición deberá ser atentida por un administrador.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : identificador numerico del objeto.  
+	- Opcionales :  
+		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
+		- POST : requestMsg : Mensaje emitido junto con la solicitud del préstamo  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjectType, idObject  
+	- amountType, requestMsgType  
+	- auth  
+	- invalidData  
+	- permission  
+	- amount (si se intenta realizar el prestamo directamente)  
+ 
 ## 2.1.2.4.2 Solicitar objeto como grupo  
+- Función : /app/requestAsGroup  
+- Descripción :  
+	- Permite realizar una solicitud de préstamo a un grupo como miembro de otro grupo. Dicha petición deberá ser atentida por un administrador.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : identificador numerico del objeto.  
+		- POST : idGroup  
+	- Opcionales :  
+		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
+		- POST : requestMsg : Mensaje emitido junto con la solicitud del préstamo  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjectType, idObject  
+	- idGroupType, idGroup  
+	- amountType, requestMsgType  
+	- auth  
+	- invalidData  
+	- permission  
 
 ## 2.1.2.4.3 Solicitar objeto como usuario  
+- Función : /app/requestAsUser  
+- Descripción :  
+	- Permite realizar una solicitud de préstamo a un grupo como usuario particular. Dicha petición deberá ser atentida por un administrador.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idObject : identificador numerico del objeto.  
+	- Opcionales :  
+		- POST : amount : cantidad (en caso de que proceda. Por defecto 1)  
+		- POST : requestMsg : Mensaje emitido junto con la solicitud del préstamo  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idObjectType, idObject  
+	- amountType, requestMsgType  
+	- auth  
+	- invalidData  
 
 ## 2.1.2.5 Aceptar solicitud de préstamo  
+- Función : /app/lendGObject  
+- Descripción :  
+	- Permite aceptar una solicitud de prestamo recibida. Tanto por miembros, otros grupos o usuarios particulares. El usuario que realice esta petición deberá ser administrador del grupo dueño del objeto a prestar.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idRequest  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idRequestType, idRequest  
+	- amountType, requestMsgType  
+	- auth, invalidData, permission  
+	- amount  
+	- invalidData  
 
 ## 2.1.2.6 Rechazar/Borrar solicitud de préstamo  
 
