@@ -301,6 +301,8 @@
 	- invalidData  
 	- permission  
 
+## TODO 1.1.2.9 Añadir un tag a un objeto  
+
 ## 2.1.1.1 Crear un grupo  
 - Funcion : /app/createGroup  
 - Descripción :  
