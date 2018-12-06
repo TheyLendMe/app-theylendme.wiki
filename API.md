@@ -764,35 +764,228 @@
 	- invalidData  
 
 ## 2.1.2.6 Rechazar/Borrar solicitud de préstamo  
+- Función : /app/deleteGRequest  
+- Descripción :  
+	- Permite rechazar una solicitud de prestamo si se es administrador del grupo que la recive. A su vez, tambien permite cancelar una solicitud realizada si se es el usuario que la realizó.
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idRequest  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idRequestType, idRequest  
+	- auth, invalidData, permission  
 
 ## 2.1.2.7 Reclamar un préstamo  
+- Función : /app/claimGObject  
+- Descripción :  
+	- Permite reclamar un préstamo realizado al usuario/grupo que lo obtuvo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idLoan  
+	- Opcionales :  
+		- POST : claimMsg  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idLoanType, idLoan  
+	- claimMsgType, claimMsg  
+	- auth, invalidData, permission  
 
 ## TODO 2.1.2.8 Borrar una reclamación  
 
 ## 2.1.2.9 Devolver un objeto  
+- Función : /app/returnLentGObject  
+- Descripción :  
+	- Permite devolver un préstamo. Esta peticion debe ser realiza por el administrador del grupo dueño del objeto.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idLoan  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idLoanType, idLoan  
+	- auth, invalidData, permission  
 
 ## 2.2.1.1 Ver grupos (solo públicos)  
+- Función : /app/getGroups  
+- Descripción :  
+	- Permite obtener una lista de los grupos publicos existentes. El perfil de grupo suministrado se enceuntra reducido.  
+- INPUT  
+- Errores  
 
 ## 2.2.1.2 Ver objetos (solo públicos)  
+- Función : /app/getObjects  
+- Descripción :  
+	- Permite obtener un listado de los objetos existentes tanto en grupos publicos como usuarios.    
+- INPUT   
+- Errores  
 
 ## 2.2.2.1 Ver información de grupo (grupos públicos)  
+- Función : /app/getGroupInfo  
+- Descripción :  
+	- Permite obtener el perfil completo de un grupo. Requiere ser miembro del grupo en caso de ser privado. En caso contrario el perfil es accesible a todo el mundo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.2.2 TODO Ver objetos del grupo (grupos públicos)  
 
 ## 2.2.3.1 Ver solicitudes de acceso al grupo  
+- Función : /app/getJoinRequests  
+- Descripción :  
+	- Permite obtener las solicitudes de acceso realizadas al grupo. Requiere ser un miembro del grupo para verlas, aunque para aceptarlas hay que ser administrador.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.2 Ver miembros de un grupo  
+- Función : /app/getGroupMembers  
+- Descripción :  
+	- Permite obtener una lista de los miembros del grupo. Requiere ser miembro del grupo para obtenerla.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.3 Ver grupos de un usuario  
+- Función : /app/getAsociatedGroups  
+- Descripción :  
+	- Permite obtener una lista de los grupos a los que pertecene un usuario. Devuelve por separado aquellos en los que es admin, miembro o simplemente ha solicitado el acceso. Esta funcion solo puede solicitarse para el perfil de uno mismo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- auth  
 
 ## 2.2.3.4 Ver informacion de un grupo (grupos privados)  
+- Función : /app/getGroupInfo  
+- Descripción :  
+	- Permite obtener el perfil completo de un grupo. Requiere ser miembro del grupo en caso de ser privado. En caso contrario el perfil es accesible a todo el mundo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.5 Ver inventario de un grupo  
+- Función : /app/getGroupInventary  
+- Descripción :  
+	- Permite obtener un listado del inventario de un grupo. Devuelve por separado los objetos propios del grupo
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.6 Ver objetos de un grupo  
+- Función : /app/getGroupObjects  
+- Descripción :  
+	- Permite obtener un listado de los objetos de un grupo. Hay que ser miembro de dicho grupo para solicitar este listado.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.7 Ver solicitudes de préstamo  
+- Función : /app/getGroupRequests  
+- Descripción :  
+	- Permite obtener un listado de las peticiones recibidas a un grupo. Hay que ser miembro para verlas, mientras que hay que ser administrador para aceptarlas.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.8 Ver préstamos  
+- Función : /app/getGroupLoans  
+- Descripción :  
+	- Permite obtener un listado de los prestamos recibidos y realizados a un grupo. Los devuelve por separado segun su condicion : Prestamo a un miembro, a otro grupo, recibido de otro grupo o a otro usuario. Requiere ser un miembro del grupo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
 
 ## 2.2.3.9 Ver reclamaciones  
+- Función : /app/getGroupClaims  
+- Descripción :  
+	- Permite obtener un listado de las reclamaciones asociadas al grupo. Devuelve por separado las peticiones internas de miembros, las recibidas de otros grupos, las realizadas a otros grupos y las realizadas a otros usuarios.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser : id de firebase auth  
+		- POST : token : private token de firebase auth  
+		- POST : idGroup  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- idGroupType, idGroup  
+	- auth, invalidData, permission  
