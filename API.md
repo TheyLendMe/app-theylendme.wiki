@@ -296,6 +296,118 @@
 
 ## TODO 1.1.2.10 Eliminar un tag de un objeto  
 
+## 1.2.1.1 Ver objetos  
+- Funcion : /app/getObjects  
+- Descripción :  
+	- Permite obtener un listado de los objetos de usuario existentes. No requiere autentificarse ni pide parámetros. Lista también los objetos públicos de grupos
+- INPUT
+- Errores
+
+## 1.2.1.2.1 Ver objetos de usuario  
+- Función : /app/getObjectsByUser  
+- Descripción :  
+	- Permite listar los objetos de un usuario a partir de su id. No requiere autentificarse ni autorizacion.  
+-INPUT  
+	- Obligatorio :  
+		- POST : idUser  
+- Errorers  
+	- idUser, idUserType  
+	- invalidData  
+
+## 1.2.1.2.2 Ver objetos de usuario v2  
+- Función : /app/getObjectsByUser_v2  
+- Descripción :  
+	- Permite obtener una lista de los objetos del usuario. No requiere autentificación ni autorización. Lista por separado los objetos del usuario junto con las peticiones que tiene pendiente sobre ellos. Los objetos del usuario con la cantidad que dispone en lugar de la declarada en la creación del objeto (restarle los prestamos realizados), junto con los prestamos realizados y sus respectivas reclamaciones si las hubiera. También devuelve una lista de los objetos que le han prestado al usuario junto con sus posibles reclamaciones.
+-INPUT  
+	- Obligatorio :  
+		- POST : idUser  
+- Errorers  
+	- idUser, idUserType  
+	- invalidData  
+
+## TODO 1.2.1.3 Buscar objetos por tag  
+
+## 1.2.2.1 Ver info de un usuario  
+- Función : /app/getUserInfo  
+- Descripción :  
+	- Permite obtener el perfil de usuario completo. Require de autentificacion y del id del usuario a evaluar.
+- INPUT  
+	- Obligatorio :  
+		- POST : idUser  
+		- POST : token  
+		- POST : idOtherUser  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- idOtherUserType, idOtherUser  
+	- invalidToken, invalidUser  
+	- auth  
+	- invalidData  
+
+## TODO 1.2.2.2 Ver estadísticas del usuario  
+
+## 1.2.3.1 Ver inventario del usuario  
+- Función : /app/getUserInventary  
+- Descripción :  
+	- Permite obtener los objetos que custodia un usuario. Requiere autentificacion y unicamente puede utilizarse por un usuario para ver su propio inventario. El inventario son los objetos del usuario, especificando la cantidad de objetos que se crearon (cantidad maxima) y los que no han sido prestados. Tambien nos añade los objetos que se le han prestado al usuario, sin especificar cantidad maxima  
+- INPUT  
+	- Obligatorio :  
+		- POST : idUser  
+		- POST : token  
+- Errores  
+	- idUser, idUserType  
+	- token, tokenType  
+	- invalidToken, invalidUser  
+	- auth  
+
+## 1.2.3.2 Ver solicitudes de préstamo  
+- Función : /app/getUserRequests  
+- Descripción :  
+	- Permite obtener las peticiones realizar por y hacia el usuario. Requiere el id de usuario y el token de acceso. Solo puede usarse para comprobar el perfil de uno mismo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+- Errores  
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- auth  
+
+## 1.2.3.3 Ver présamos realizados  
+- Función : /app/getUserLoans
+- Descripción :  
+	- Permite obtener los prestamos realizados por y al usuario. Requiere autentificacion y solo puede usarse para uno mismo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+- Errores
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- auth  
+
+## 1.2.3.4 Ver reclamaciones  
+- Función : /app/getUserClaims  
+- Descripción :  
+	- Permite obtener las reclamaciones realizadas por y al usuario. Requiere autentificacion y solo puede usarse para uno mismo.  
+- INPUT  
+	- Obligatorios :  
+		- POST : idUser  
+		- POST : token  
+- Errores
+	- idUserType, idUser  
+	- tokenType, token  
+	- invalidToken, invalidUser  
+	- auth  
+
+## TODO 1.2.3.5 Ver los tags de un objeto
+
+## TODO 1.2.3.6 Ver historial de un objeto  
+
+## TODO 1.2.3.7 Ver historial completo  
+
 ## 2.1.1.1 Crear un grupo  
 - Funcion : /app/createGroup  
 - Descripción :  
