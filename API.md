@@ -769,7 +769,7 @@
 
 ## TODO 2.1.2.8 Borrar una reclamación  
 
-## 2.1.2.8 Devolver un objeto  
+## 2.1.2.9 Devolver un objeto  
 
 ## 2.2.1.1 Ver grupos (solo públicos)  
 
