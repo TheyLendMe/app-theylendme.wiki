@@ -303,6 +303,8 @@
 
 ## TODO 1.1.2.9 Añadir un tag a un objeto  
 
+## TODO 1.1.2.10 Eliminar un tag de un objeto  
+
 ## 2.1.1.1 Crear un grupo  
 - Funcion : /app/createGroup  
 - Descripción :  
