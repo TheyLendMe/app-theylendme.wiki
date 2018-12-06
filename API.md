@@ -307,7 +307,7 @@
 - Función : /app/getObjectsByUser  
 - Descripción :  
 	- Permite listar los objetos de un usuario a partir de su id. No requiere autentificarse ni autorizacion.  
--INPUT  
+- INPUT  
 	- Obligatorio :  
 		- POST : idUser  
 - Errorers  
@@ -317,8 +317,8 @@
 ## 1.2.1.2.2 Ver objetos de usuario v2  
 - Función : /app/getObjectsByUser_v2  
 - Descripción :  
-	- Permite obtener una lista de los objetos del usuario. No requiere autentificación ni autorización. Lista por separado los objetos del usuario junto con las peticiones que tiene pendiente sobre ellos. Los objetos del usuario con la cantidad que dispone en lugar de la declarada en la creación del objeto (restarle los prestamos realizados), junto con los prestamos realizados y sus respectivas reclamaciones si las hubiera. También devuelve una lista de los objetos que le han prestado al usuario junto con sus posibles reclamaciones.
--INPUT  
+	- Permite obtener una lista de los objetos del usuario. No requiere autentificación ni autorización. Lista por separado los objetos del usuario junto con las peticiones que tiene pendiente sobre ellos. Los objetos del usuario con la cantidad que dispone en lugar de la declarada en la creación del objeto (restarle los prestamos realizados), junto con los prestamos realizados y sus respectivas reclamaciones si las hubiera. También devuelve una lista de los objetos que le han prestado al usuario junto con sus posibles reclamaciones.  
+- INPUT  
 	- Obligatorio :  
 		- POST : idUser  
 - Errorers  
