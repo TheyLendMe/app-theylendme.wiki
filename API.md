@@ -14,7 +14,7 @@
 			- [1.1.2.5 Aceptar solicitud](#)  
 			- [1.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [1.1.2.7 Reclamar un préstamo](#)  
-			- [TODO 1.1.2.8 Borrar reclamación](#)  
+			- [1.1.2.8 Borrar reclamación](#)  
 			- [1.1.2.9 Devolver un objeto](#)  
 			- [TODO 1.1.2.10 Añadir un tag a un objeto](#)  
 			- [TODO 1.1.2.11 Eliminar un tag de un objeto](#)  
@@ -44,7 +44,7 @@
 			- [2.1.1.3 Borrar grupo](#)  
 			- [2.1.1.4 Solicitar unirse a un grupo](#)  
 			- [2.1.1.5 Aceptar solicitud de acceso](#)  
-			- [TODO 2.1.1.6 Rechazar/Borrar solicitud de acceso del grupo](#)  
+			- [2.1.1.6 Rechazar/Borrar solicitud de acceso del grupo](#)  
 			- [2.1.1.7 Obtener código de acceso](#)  
 			- [2.1.1.8 Unirse mediante código de acceso](#)  
 				- [2.1.1.8.1 Como usuario registrado en la app](#)  
@@ -52,7 +52,7 @@
 			- [2.1.1.9 Abandonar un grupo](#)  
 			- [2.1.1.10 Expulsar de un grupo](#)  
 			- [2.1.1.11 Hacer admin de grupo a otro miembro](#)  
-			- [TODO 2.1.1.12 Degradar un admin a miembro](#)  
+			- [2.1.1.12 Degradar un admin a miembro](#)  
 		- 2.1.2 Gestión de objetos en grupo  
 			- [2.1.2.1 Crear objeto](#)  
 			- [2.1.2.2 Modificar propiedades de objeto](#)  
@@ -64,7 +64,7 @@
 			- [2.1.2.5 Aceptar solicitud de préstamo](#)  
 			- [2.1.2.6 Rechazar/Borrar solicitud de préstamo](#)  
 			- [2.1.2.7 Reclamar un préstamo](#)  
-			- [TODO 2.1.2.8 Borrar una reclamación](#)  
+			- [2.1.2.8 Borrar una reclamación](#)  
 			- [2.1.2.9 Devolver un objeto](#)  
 	- 2.2 Getters de grupos  
 		- 2.2.1 Sin autentificación  
